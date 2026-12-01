@@ -13,7 +13,7 @@
 * None.
 
 ### Notes
-* None.
+* Updated the super pom to build with Kotlin `2.4.20`.
 
 ## [1.16.0] - 2026-11-23
 ### Breaking Changes
